@@ -11,4 +11,8 @@ public class PresupuestoPedido {
 		return descuento;
 	}
 	
+	public double calcularTotal(double subtotal, double descuento) {
+		return subtotal - descuento;
+	}
+
 }
